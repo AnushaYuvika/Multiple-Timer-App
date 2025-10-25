@@ -1,0 +1,147 @@
+body {
+background-color: #0b0b17;
+color: white;
+font-family: Arial, sans-serif;
+text-align: center;
+margin: 0;
+padding: 0;
+}
+
+
+.container {
+max-width: 500px;
+margin: 50px auto;
+}
+
+
+h1 {
+margin-bottom: 20px;
+}
+
+
+.timer-input {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+background-color: #1e1e2f;
+border-radius: 10px; 
+padding: 15px;
+}
+
+input[type="number"] {
+  width: 50px;
+  max-width: 20%;
+  padding: 10px;
+  background-color: #1e1e2f;
+  color: #fff;                  
+  border: none; 
+  text-decoration: underline;
+  border-radius: 0;             
+  text-align: center;
+  margin: 0 5px;
+  font-size: 18px;              
+}
+
+input[type="number"]::placeholder {
+  color: #fff;                  
+}
+
+
+button {
+flex-shrink: 1;
+min-width: 80px;
+background-color: #f9e65c;
+border: none;
+border-radius: 20px;
+padding: 10px 25px;
+margin-left: 10px;
+cursor: pointer;
+font-weight: bold;
+}
+
+
+button:hover {
+opacity: 0.9;
+}
+
+
+.timers-list {
+margin-top: 30px;
+}
+
+
+.timer {
+  background-color: #f9e65c;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  border-radius: 10px;
+  padding: 10px 15px; 
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: black;
+  gap: 30px;
+  font-weight: bold;
+}
+
+button.stop-btn {
+  background-color: #323250; 
+  color: #fff;
+  font-weight: bold;
+  border-radius: 20px;
+  padding: 10px 25px;
+  cursor: pointer;
+}
+
+
+#timerHead {
+  display: inline-block;        
+  background-color: #414146;    
+  color: #fff;                  
+  border: none;
+  border-radius: 30px;          
+  padding: 1px 60px;            
+  cursor: default;              
+  margin-top: 20px;             
+  font-size: 14px;              
+}
+
+.timer.running {
+  background-color: #1e1e2f; 
+  color: white;  
+  margin-top: 20px;             
+}
+
+.timer.running {
+  background-color: #1e1e2f; 
+  color: white;  
+  margin-top: 20px;  
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 10px 20px; 
+  gap: 0; 
+  flex-wrap: wrap;
+  font-weight: normal;
+}
+
+
+@media (max-width: 480px) {
+  .timer-input input[type="number"] {
+    width: 40px;
+    font-size: 14px;
+  }
+
+  button {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .timer {
+    font-size: 16px;
+    flex-direction: column; 
+    align-items: center;
+    gap: 10px;
+  }
+}
